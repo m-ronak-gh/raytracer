@@ -4,6 +4,7 @@ A simple interactive **2D ray tracing visualizer** written in **C** using **SDL2
 The project demonstrates the fundamentals of ray casting, light simulation, and geometric intersection detection.
 
 ## Demo
+<img width="1195" height="727" alt="image" src="https://github.com/user-attachments/assets/d714dd19-8dcd-4c2f-a54c-eba558169b60" />
 
 The program renders a scene where a light source emits hundreds of rays in all directions.
 Rays stop when they collide with objects in the scene, creating a real-time visualization of light propagation.
